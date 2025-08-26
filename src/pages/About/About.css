@@ -1,0 +1,165 @@
+.about {
+    padding: 2rem 0;
+  }
+  
+  .about .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .about h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #2c5530;
+  }
+  
+  .about-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: center;
+  }
+  
+  .about-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #2c5530;
+  }
+  
+  .about-content p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+  
+  .about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .mission-values {
+    margin-bottom: 4rem;
+  }
+  
+  .mission-values h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2c5530;
+  }
+  
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+  
+  .value-card {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  
+  .value-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .value-card h3 {
+    color: #2c5530;
+    margin-bottom: 1rem;
+  }
+  
+  .process {
+    margin-bottom: 4rem;
+  }
+  
+  .process h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2c5530;
+  }
+  
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+  }
+  
+  .step {
+    text-align: center;
+    position: relative;
+  }
+  
+  .step-number {
+    width: 50px;
+    height: 50px;
+    background-color: #2c5530;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0 auto 1rem;
+  }
+  
+  .step h3 {
+    margin-bottom: 0.5rem;
+    color: #2c5530;
+  }
+  
+  .stats {
+    margin-bottom: 2rem;
+  }
+  
+  .stats h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2c5530;
+  }
+  
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+  }
+  
+  .stat {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #2c5530;
+    color: white;
+    border-radius: 10px;
+  }
+  
+  .stat h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  @media (max-width: 968px) {
+    .about-hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    
+    .process-steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .values-grid,
+    .process-steps,
+    .stats-grid {
+      grid-template-columns: 1fr;
+    }
+  }
