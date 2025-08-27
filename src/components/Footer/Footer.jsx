@@ -25,8 +25,8 @@ const Footer = () => {
           
           <div className="footer-section">
             <h4>Contact Info</h4>
-            <p>Email: info@palletliquidation.com</p>
-            <p>Phone: (555) 123-4567</p>
+            <p>Email:  Liquidationpallets3@gmail.com</p>
+            <p>Phone: +1 (323) 929-2495 </p>
             <p>Address: 123 Commerce St, Business City, BC 12345</p>
           </div>
           

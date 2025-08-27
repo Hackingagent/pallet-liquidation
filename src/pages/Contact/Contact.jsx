@@ -49,12 +49,12 @@ const Contact = () => {
               
               <div className="contact-item">
                 <h3>📞 Phone</h3>
-                <p>(555) 123-4567</p>
+                <p>+1 (323) 929-2495 </p>
               </div>
               
               <div className="contact-item">
                 <h3>✉️ Email</h3>
-                <p>info@palletliquidation.com</p>
+                <p>Liquidationpallets3@gmail.com</p>
               </div>
               
               <div className="contact-item">
